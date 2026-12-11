@@ -11,7 +11,7 @@
 // Seu WhatsApp
 // Somente números.
 // Exemplo: 5534999999999
-const WHATSAPP = "555492649735";
+const WHATSAPP = "";
 
 // Sua chave Pix
 const CHAVE_PIX = "31971705564";
